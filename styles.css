@@ -1,0 +1,105 @@
+:root {
+  --bg-dark: #0f172a;
+  --bg-card: #111827;
+  --accent: #38bdf8;
+  --text-main: #e5e7eb;
+  --text-muted: #9ca3af;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--bg-dark);
+  color: var(--text-main);
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 30px 20px;
+  background: linear-gradient(135deg, #020617, #020617);
+  border-bottom: 2px solid var(--accent);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+}
+
+header p {
+  margin: 8px 0 0;
+  color: var(--text-muted);
+}
+
+/* LinkedIn link */
+.linkedin {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.linkedin:hover {
+  text-decoration: underline;
+}
+
+/* Navigation */
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 12px;
+  background: #020617;
+}
+
+.nav a {
+  color: var(--text-main);
+  text-decoration: none;
+  padding: 8px 14px;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.nav a:hover {
+  background: var(--accent);
+  color: #020617;
+}
+
+/* Sections */
+section {
+  background: var(--bg-card);
+  width: 80%;
+  max-width: 900px;
+  margin: 25px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(56,189,248,0.1);
+}
+
+h2 {
+  color: var(--accent);
+  border-bottom: 1px solid #1f2937;
+  padding-bottom: 6px;
+}
+
+/* Lists */
+ul {
+  list-style: square;
+  padding-left: 20px;
+}
+
+li {
+  margin: 8px 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  section {
+    width: 90%;
+  }
+
+  header h1 {
+    font-size: 1.8rem;
+  }
+}
